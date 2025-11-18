@@ -1,5 +1,3 @@
-# Documentação Técnica do Projeto
-
 Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parcialmente, o seu programa.
 
 ## Especificação de requisitos funcionais e não-funcionais do software
