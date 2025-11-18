@@ -67,7 +67,6 @@ Este manual descreve como utilizar as funcionalidades do sistema Myriel para cad
 *   **Passo 1:** Acesse `Admin` > `Usuários`.
 *   **Passo 2:** Nesta tela, você pode `Criar`, `Editar` ou `Excluir` perfis de usuário e definir suas permissões atribuindo-os aos grupos correspondentes.
 
----
 
 ## Operadores Financeiros (Operator)
 
@@ -88,7 +87,6 @@ Este manual descreve como utilizar as funcionalidades do sistema Myriel para cad
 *Exceções ou potenciais problemas:*
 *   **Se** for registrado um pagamento parcial, **então** o status da fatura permanecerá como `Parcialmente Paga` até que o valor total seja quitado.
 
----
 
 ## Locatários (Tenant)
 
