@@ -2,7 +2,6 @@
 
 Este manual descreve como utilizar as funcionalidades do sistema Myriel para cada tipo de usuário.
 
----
 
 ## Gestores de Contratos (Administrator)
 *Este perfil possui acesso a todas as funcionalidades do sistema.*
@@ -70,7 +69,6 @@ Este manual descreve como utilizar as funcionalidades do sistema Myriel para cad
 *   **Passo 1:** Acesse `Admin` > `Usuários`.
 *   **Passo 2:** Nesta tela, você pode `Criar`, `Editar` ou `Excluir` perfis de usuário e definir suas permissões atribuindo-os aos grupos correspondentes.
 
----
 
 ## Operadores Financeiros (Operator)
 
@@ -91,7 +89,6 @@ Este manual descreve como utilizar as funcionalidades do sistema Myriel para cad
 *Exceções ou potenciais problemas:*
 *   **Se** for registrado um pagamento parcial, **então** o status da fatura permanecerá como `Parcialmente Paga` até que o valor total seja quitado.
 
----
 
 ## Locatários (Tenant)
 
@@ -109,7 +106,6 @@ Este manual descreve como utilizar as funcionalidades do sistema Myriel para cad
 *Exceções ou potenciais problemas:*
 *   **Se** a fatura estiver vencida, **é porque** o prazo de pagamento expirou, e um aviso será exibido em destaque na tela.
 
----
 
 ## Proprietários (Owner/Landlord)
 
