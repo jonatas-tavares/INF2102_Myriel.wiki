@@ -1,5 +1,3 @@
-# Manual de Utilização para Usuários Contemplados
-
 Este manual descreve como utilizar as funcionalidades do sistema Myriel para cada tipo de usuário.
 
 
