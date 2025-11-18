@@ -1,5 +1,3 @@
-# Visão de Projeto
-
 Esta seção contém cenários que orientam o projeto, uso e evolução do software Myriel.
 
 ## Cenário Positivo 1: Cadastro de um novo contrato
