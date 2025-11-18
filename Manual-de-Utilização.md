@@ -1,6 +1,6 @@
 Este manual descreve como utilizar as funcionalidades do sistema Myriel para cada tipo de usuário.
 
----
+
 
 ## Gestores de Contratos (Administrator)
 *Este perfil possui acesso a todas as funcionalidades do sistema.*
