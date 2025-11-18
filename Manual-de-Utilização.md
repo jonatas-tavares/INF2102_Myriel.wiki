@@ -1,7 +1,6 @@
 Este manual descreve como utilizar as funcionalidades do sistema Myriel para cada tipo de usuário.
 
 
-
 ## Gestores de Contratos (Administrator)
 *Este perfil possui acesso a todas as funcionalidades do sistema.*
 
@@ -107,7 +106,6 @@ Este manual descreve como utilizar as funcionalidades do sistema Myriel para cad
 *Exceções ou potenciais problemas:*
 *   **Se** a fatura estiver vencida, **é porque** o prazo de pagamento expirou, e um aviso será exibido em destaque na tela.
 
----
 
 ## Proprietários (Owner/Landlord)
 
