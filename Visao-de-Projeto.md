@@ -12,14 +12,14 @@ Alexandre precisa registrar um novo contrato de locação para a "Loja de Sapato
 
 Beatriz recebe um e-mail notificando sobre a nova fatura de aluguel. Ela clica no link, que a direciona para o Portal do Cliente do Myriel. Após fazer login, ela visualiza a fatura do mês corrente com o detalhamento de todos os custos. Ela também navega para a seção "Histórico Financeiro", onde consegue ver todas as faturas anteriores, seus status de pagamento e baixar os comprovantes. Satisfeita, ela baixa a fatura atual em PDF para enviar ao seu departamento financeiro.
 
-## Cenário Negativo 1: Tentativa de gerar fatura com dados desatualizados
+## Cenário Negativo 1: Limitação de Desempenho em Relatórios Grandes
+
+**Ator:** Alexandre, um Gestor de Contratos (Administrator).
+
+No final do ano, Alexandre tenta gerar um relatório financeiro consolidado para todos os imóveis da base, abrangendo milhares de transações e faturas. Após um longo tempo de processamento, o sistema apresenta uma tela de erro informando que o tempo limite foi excedido e que não foi possível gerar um relatório com um volume tão grande de dados de uma só vez. A mensagem sugere que ele aplique filtros para gerar relatórios menores, por imóvel ou por trimestre. Isso expõe uma limitação de performance do sistema ao lidar com exportações de dados em massa, forçando o usuário a contornar o problema quebrando uma tarefa grande em várias menores.
+
+## Cenário Negativo 2: Limitação de Integração com Sistemas Externos
 
 **Ator:** Carlos, um Operador Financeiro (Operator).
 
-Carlos está fazendo o fechamento do mês e tenta gerar manualmente uma fatura para um contrato específico que estava com uma pendência. Ao tentar gerar o documento, o sistema exibe um alerta informando que "Não é possível gerar a fatura, pois o índice de reajuste (IGP-M) do ano corrente ainda não foi cadastrado". O sistema não permite a geração do boleto com valores desatualizados, evitando um erro que poderia causar problemas financeiros e de relacionamento com o cliente. Carlos então vai para a seção de configuração de índices, insere o valor correto e consegue gerar a fatura sem mais problemas.
-
-## Cenário Negativo 2: Acesso a informações não autorizadas
-
-**Ator:** Fernando, um Gerente de Propriedade (Property Manager).
-
-Fernando é responsável pelas vistorias e manutenção. Ele está curioso sobre os detalhes financeiros de um contrato de uma loja que ele inspecionou. Ele tenta acessar a aba "Detalhes Financeiros" do contrato no sistema. No entanto, o sistema exibe uma mensagem de "Acesso Negado", informando que seu perfil de "Gerente de Propriedade" não tem permissão para visualizar informações financeiras confidenciais, como valores de aluguel e histórico de pagamentos. A ação é registrada nos logs de auditoria do sistema. Isso garante a segurança e a confidencialidade dos dados, conforme as regras de negócio da empresa.
+A empresa de Carlos contratou um novo software de contabilidade e ele foi encarregado de integrar o Myriel ao novo sistema. Ao acessar as configurações, ele descobre que o Myriel só oferece exportação de dados no formato CSV genérico e não possui uma API pública ou um conector dedicado para o software específico que a empresa adquiriu. Por causa dessa limitação, Carlos não consegue automatizar o fluxo de dados e precisa realizar a importação manualmente no outro sistema toda semana, um processo suscetível a erros.
