@@ -2,7 +2,7 @@ Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parci
 
 ## Especificação de requisitos funcionais e não-funcionais do software
 
-Este documento detalha os requisitos funcionais, regras de negócio e requisitos não-funcionais do software Myriel.
+Esta seção detalha os requisitos funcionais, regras de negócio e requisitos não-funcionais do software Myriel.
 
 ### Requisitos Funcionais (RF)
 
