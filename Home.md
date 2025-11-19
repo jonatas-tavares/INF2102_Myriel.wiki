@@ -33,6 +33,6 @@ O modelo de negócio associado ao "Myriel" se baseia na propriedade intelectual 
 
 ---
 
-*   [Visão de Projeto](./Visao-de-Projeto.md)
-*   [Documentação Técnica do Projeto](./Documentacao-Tecnica.md)
-*   [Manual de Utilização para Usuários Contemplados](./Manual-de-Utilizacao.md)
+*   [Visão de Projeto](https://github.com/jonatas-tavares/INF2102_Myriel/wiki/Visao-de-Projeto)
+*   [Documentação Técnica do Projeto](https://github.com/jonatas-tavares/INF2102_Myriel/wiki/Documenta%C3%A7%C3%A3o-T%C3%A9cnica-do-Projeto)
+*   [Manual de Utilização para Usuários Contemplados](https://github.com/jonatas-tavares/INF2102_Myriel/wiki/Manual-de-Utiliza%C3%A7%C3%A3o)
