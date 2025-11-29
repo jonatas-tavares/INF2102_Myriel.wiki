@@ -26,7 +26,7 @@ O programa foi desenvolvido para atender a diferentes perfis de usuários envolv
     *   **Debug:** Um papel para desenvolvedores com acesso total de leitura e escrita sobre todos os dados do sistema, destinado exclusivamente para fins de depuração.
 
 ### Natureza do Programa
-Este é o projeto final da disciplina INF2102 (Projeto Final de Programação). Trata-se de uma ferramenta utilitária completa, desenvolvida com fins comerciais.
+O software classifica-se como uma **prova de conceito completa** de um sistema de gestão imobiliária, atuando como uma ferramenta utilitária atualmente em estágio de desenvolvimento e validação.
 
 ### Ressalvas
 O modelo de negócio associado ao "Myriel" se baseia na propriedade intelectual do software. Portanto, o projeto não é de código aberto e seu código-fonte não pode ser disponibilizado publicamente, visando proteger a estratégia de monetização e a vantagem competitiva do produto.
